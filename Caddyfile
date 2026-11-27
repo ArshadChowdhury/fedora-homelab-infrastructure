@@ -1,0 +1,9 @@
+status.home.arpa {
+    tls internal
+    reverse_proxy uptime-kuma:3001
+}
+
+dns.home.arpa {
+    tls internal
+    reverse_proxy pihole:80
+}
